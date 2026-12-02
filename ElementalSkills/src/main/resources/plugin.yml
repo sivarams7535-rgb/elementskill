@@ -1,0 +1,18 @@
+name: ElementalSkills
+version: 1.0.0
+main: com.elementalskills.ElementalSkills
+api-version: '1.21'
+author: You
+description: Element based skills - Fire, Water, Earth, Thunder and Wind.
+commands:
+  element:
+    description: Main command of ElementalSkills
+    aliases: [elements, el]
+    usage: /element help
+permissions:
+  elementalskills.use:
+    description: Use elemental skills
+    default: true
+  elementalskills.admin:
+    description: Admin commands
+    default: op

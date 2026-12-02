@@ -1,0 +1,29 @@
+# ElementalSkills configuration
+
+wand-material: BLAZE_ROD     # item used to cast skills
+allow-self-choose: false     # can players pick their own element with /element choose? (false = random/admin only)
+allow-element-change: true   # if self-choose is on: can they change later? (resets XP)
+affect-players: true         # can skills hurt other players?
+disabled-worlds: []          # worlds where skills are disabled
+
+mana:
+  base: 100                  # mana at level 1
+  per-level: 3               # extra max mana per level
+  regen-per-second: 3
+
+progression:
+  xp-per-cast: 5
+  xp-per-level: 40
+  max-level: 30
+  damage-bonus-per-level: 0.03   # +3% skill power per level
+
+# New players get a random element with a spinning animation on screen
+join-roll:
+  enabled: true
+  delay-ticks: 60            # wait after joining before the animation starts (20 ticks = 1 second)
+  weights:                   # higher number = more likely
+    fire: 1
+    water: 1
+    earth: 1
+    thunder: 1
+    wind: 1
